@@ -28,3 +28,7 @@ src/zsh/.tuk_history
 
 .DS_Store
 **/ .DS_Store
+
+# 에이전트/지식그래프 산출물
+.worktrees/
+graphify-out/
